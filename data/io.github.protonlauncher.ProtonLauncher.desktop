@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Proton Launcher
+GenericName=Windows Program Launcher
+Comment=Run Windows programs with Proton — no Steam required
+Exec=@BIN@ %F
+Icon=io.github.protonlauncher.ProtonLauncher
+Terminal=false
+Type=Application
+Categories=Game;Utility;
+Keywords=wine;proton;windows;exe;games;
+MimeType=application/x-ms-dos-executable;application/x-msdownload;application/x-msi;application/x-ms-shortcut;
+StartupWMClass=io.github.protonlauncher.ProtonLauncher
